@@ -1,0 +1,23 @@
+.header-logo img{
+    width: 120px;
+}
+
+.group-header{
+    display: flex;
+    justify-content: space-between;
+    box-shadow: rgb(0, 0, 0, .15) 1px 1px 10px 1px;
+    padding: .6rem 1rem;
+    align-items: center;
+}
+
+.group-header .group-navigation{
+    display: flex;
+    column-gap: 20px;
+}
+
+.group-header .btn-navigation{
+    background-image: linear-gradient(to right, #d434f0, #d820fc);
+    padding: .6rem .5rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
